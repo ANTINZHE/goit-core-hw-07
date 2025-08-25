@@ -120,7 +120,7 @@ class AddressBook(UserDict):
 # jane_record.add_phone("9876543210")
 # book.add_record(jane_record)
 #
-# # Виведення всіх записів у книзі
+# # Виведення всіх записів у книз
 #
 # print(book)
 #
